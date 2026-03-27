@@ -194,7 +194,7 @@ function downloadResume(e) {
   const btn = document.getElementById('downloadBtn');
   btn.textContent = '⏳ Preparing...';
 
-  const resumeFile = 'resume.docx';
+  const resumeFile = '/Resume.docx';
   const a = document.createElement('a');
   a.href = resumeFile;
   a.download = 'HariKarthick_Resume.docx';
